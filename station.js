@@ -3,7 +3,6 @@
   const stage = root.querySelector('.stage');
   const canvas = stage.querySelector('canvas');
   const fallback = stage.querySelector('.poster');
-  const actions = root.querySelector('.object-actions');
 
   function addGroundContact(THREE, scene) {
     const layer = document.createElement('canvas');
@@ -142,13 +141,13 @@
     controls.addEventListener('change', queueDraw);
     controls.addEventListener('start', () => { stage.dataset.mode = 'dragging'; });
     controls.addEventListener('end', () => { stage.dataset.mode = 'live'; });
-    for (const button of actions.querySelectorAll('button')) {
-      button.addEventListener('click', () => {
-        const step = Number(button.dataset.angle) * Math.PI / 9;
-        camera.position.sub(controls.target).applyAxisAngle(vertical, step).add(controls.target);
-        queueDraw();
-      });
-    }
+    canvas.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      const step = (event.key === 'ArrowRight' ? 1 : -1) * Math.PI / 9;
+      camera.position.sub(controls.target).applyAxisAngle(vertical, step).add(controls.target);
+      queueDraw();
+    });
     reducedMotion.addEventListener('change', () => {
       controls.enableDamping = !reducedMotion.matches;
       queueDraw();
@@ -157,14 +156,12 @@
       event.preventDefault();
       if (fallback) fallback.hidden = false;
       canvas.hidden = true;
-      actions.hidden = true;
       stage.dataset.mode = 'static';
     });
     canvas.addEventListener('webglcontextrestored', () => {
       renderer.shadowMap.needsUpdate = true;
       if (fallback) fallback.hidden = true;
       canvas.hidden = false;
-      actions.hidden = false;
       stage.dataset.mode = 'live';
       queueDraw();
     });
@@ -188,7 +185,6 @@
     });
     if (fallback) fallback.hidden = true;
     canvas.hidden = false;
-    actions.hidden = false;
     stage.dataset.mode = 'live';
     resize();
   }

@@ -64,7 +64,7 @@ The introduction's layout and soft scene background are in `station.css`.
 with version-pinned Three.js modules. The transparent `clinagent-poster.webp`
 appears immediately and remains available if 3D loading is unavailable.
 
-Drag horizontally to rotate, or use the two keyboard-accessible arrow buttons.
+Drag horizontally to rotate, or focus the scene and use the left/right arrow keys.
 Vertical touch swipes still scroll the page. Typing pauses offscreen, while the
 page is hidden, and when reduced motion is requested. Profile content and the
 existing navigation, publication archive and image previews remain in

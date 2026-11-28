@@ -58,32 +58,7 @@
 .home-station [hidden] { display: none !important; }
 .home-station .stage[data-mode="live"] { cursor: grab; touch-action: pan-y; }
 .home-station .stage[data-mode="dragging"] { cursor: grabbing; }
-.station-caption {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 8px;
-  margin-top: 12px;
-  color: #687882;
-  font: 12px/1.4 ui-sans-serif, system-ui, -apple-system, sans-serif;
-}
-.object-actions { display: flex; align-items: center; gap: 5px; }
-.station-hint { margin-right: 3px; }
-.object-actions button {
-  display: grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  border: 1px solid #d8e2e8;
-  border-radius: 50%;
-  background: transparent;
-  color: #436375;
-  font: 19px/1 Georgia, serif;
-  cursor: pointer;
-}
-.object-actions button:hover { background: #eaf0f4; }
-.object-actions button:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.home-station canvas:focus-visible { outline: 2px solid var(--link); outline-offset: -3px; }
 @media (min-width: 901px) and (max-width: 1000px) {
   .home-section { grid-template-columns: minmax(0,1fr) 300px; gap: 20px; padding: 24px; }
 }
@@ -99,13 +74,8 @@
   .home-section .profile-heading { grid-column: auto; }
   .home-section .collaboration-line { margin: 14px 0 12px; }
   .home-section .profile-links { margin-top: 12px; }
-  .station-caption { margin-top: 4px; }
-  .station-hint { display: none; }
 }
 @media (max-width: 380px) {
   .profile-identity { grid-template-columns: 64px minmax(0,1fr); gap: 13px; }
   .home-section .avatar { width: 64px; height: 64px; }
-}
-@media (pointer: coarse) {
-  .object-actions button { width: 44px; height: 44px; }
 }

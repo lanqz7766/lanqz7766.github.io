@@ -29,9 +29,6 @@
   -webkit-mask-image: linear-gradient(#000 94%, transparent);
   mask-image: linear-gradient(#000 94%, transparent);
 }
-.station-caption { color: #7c8791; }
-.object-actions button { border-color: #d7e2ed; color: #486783; }
-.object-actions button:hover { background: #edf4fa; }
 .section { padding-top: 16px; padding-bottom: 38px; }
 .research-item { border-color: #dfe7ed; background: #fffefd; box-shadow: 0 3px 12px rgba(42,66,94,.025); }
 .research-item::before { background: #b9cbdc; }

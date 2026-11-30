@@ -27,12 +27,12 @@
     project: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>',
     conference: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 11h18M8 15h3M8 18h7"/>',
     expand: '<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>',
-    brain: '<path d="M12 5a3 3 0 0 0-5.8-1A4 4 0 0 0 3 10a4.5 4.5 0 0 0 1 8 4 4 0 0 0 8 1V5Zm0 0a3 3 0 0 1 5.8-1A4 4 0 0 1 21 10a4.5 4.5 0 0 1-1 8 4 4 0 0 1-8 1"/><path d="M7 4v3M3 10h3l2 2M4 18h3v-3M17 4v3M21 10h-3l-2 2M20 18h-3v-3"/>',
-    chip: '<rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/><rect x="9" y="9" width="6" height="6" rx="1"/>',
+    medical: '<g stroke="none"><path d="M8 3h8v5h-2V5h-4v3H8Z" fill="#527e77"/><path d="M4 7h16v2h2v11h-2v2H4v-2H2V9h2Z" fill="#527e77"/><path d="M4 9h16v10h-2v1H4Z" fill="#8fbbb0"/><path d="M4 9h14v2H4Z" fill="#cde4d7"/><path d="M18 9h2v10h-2ZM4 18h14v2H4Z" fill="#719c98"/><path d="M10 11h4v3h3v3h-3v3h-4v-3H7v-3h3Z" fill="#5e8b80"/><path d="M10 10h4v3h3v3h-3v3h-4v-3H7v-3h3Z" fill="#f2f5de"/><path d="M4 9h2v2H4Z" fill="#f2f8ed"/></g>',
+    chip: '<g stroke="none"><path d="M7 1h2v4H7Zm5 0h2v4h-2Zm5 0h2v4h-2ZM7 19h2v4H7Zm5 0h2v4h-2Zm5 0h2v4h-2ZM1 7h4v2H1Zm0 5h4v2H1Zm0 5h4v2H1ZM19 7h4v2h-4Zm0 5h4v2h-4Zm0 5h4v2h-4Z" fill="#b99b6b"/><path d="M6 4h12v2h2v12h-2v2H6v-2H4V6h2Z" fill="#8c714b"/><path d="M6 6h12v12H6Z" fill="#d9c299"/><path d="M6 6h12v2H6Z" fill="#f5e8cd"/><path d="M16 8h2v10H6v-2h10Z" fill="#b99b6b"/><path d="M9 9h6v6H9Z" fill="#8c714b"/><path d="M10 9h5v2h-3v2h2v2h-4v-2h1v-2h-1Z" fill="#fff1ca"/></g>',
     activity: '<path d="M22 12h-4l-3 8L9 4l-3 8H2"/>',
     zap: '<path d="M13 2 3 14h8l-1 8 11-14h-8l1-6Z"/>',
     eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
-    nodes: '<circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="m8.5 7.5 7 0M7.5 8.5l3 7M16.5 8.5l-3 7"/>'
+    agent: '<g stroke="none"><path d="M11 3h2v4h-2Z" fill="#527293"/><path d="M10 1h4v3h-4Z" fill="#c7ac76"/><path d="M5 6h14v2h2v11h-2v2H5v-2H3V8h2Z" fill="#527293"/><path d="M5 8h14v11H5Z" fill="#a9c5df"/><path d="M5 8h12v2H5Z" fill="#e0edf5"/><path d="M17 8h2v11H5v-2h12Z" fill="#7898bc"/><path d="M6 10h12v6H6Z" fill="#3c5878"/><path d="M8 11h2v3H8Zm6 0h2v3h-2Z" fill="#f2f6e9"/><path d="M10 17h4v1h-4Z" fill="#edf4f6"/><path d="M1 10h2v6H1Zm20 0h2v6h-2Z" fill="#7898bc"/></g>'
   };
 
   const brandIcons = {
@@ -520,8 +520,8 @@
       const title = document.createElement("h3");
       title.textContent = item.title;
       const researchIcon = createIcon({
-        "Medical AI": "brain",
-        "Agentic AI": "nodes",
+        "Medical AI": "medical",
+        "Agentic AI": "agent",
         "Efficient AI": "chip"
       }[item.title]);
       if (researchIcon) {

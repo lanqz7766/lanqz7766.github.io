@@ -702,18 +702,6 @@ h3 {
   box-shadow: 0 3px 12px rgba(40, 72, 96, 0.035);
 }
 
-.research-item::before {
-  content: "";
-  position: absolute;
-  top: -1px;
-  left: 18px;
-  width: 40px;
-  height: 2px;
-  background: #7c9db2;
-  transform: scaleX(0.6);
-  transform-origin: left;
-  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
-}
 
 .research-item h3 {
   display: flex;

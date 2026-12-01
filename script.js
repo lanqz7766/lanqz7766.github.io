@@ -930,26 +930,23 @@
       organization.append(role);
       service.append(organization);
 
-      const reviewTitle = document.createElement("h3");
-      reviewTitle.className = "service-review-title";
-      reviewTitle.textContent = "Peer Review";
       const columns = document.createElement("div");
       columns.className = "service-review-columns";
       reviewGroups.forEach((group) => {
         const column = document.createElement("div");
         const title = document.createElement("h4");
-        title.textContent = group.title === "Conference Reviewer" ? "Conferences" : "Journals";
+        title.textContent = group.title;
         const list = document.createElement("ul");
         list.className = "service-review-list";
         group.items.forEach((item) => {
           const row = document.createElement("li");
-          row.append(createLink(item, "service-venue"));
+          row.textContent = item.label;
           list.append(row);
         });
         column.append(title, list);
         columns.append(column);
       });
-      service.append(reviewTitle, columns);
+      service.append(columns);
       return;
     }
 

@@ -574,6 +574,8 @@ window.SITE_CONTENT = {
     {
       title: "Conference Reviewer",
       items: [
+        { label: "ICASSP 2027" },
+        { label: "IJCAI 2027" },
         {
           label: "ICLR 2026",
           url: "https://iclr.cc/Conferences/2026"
@@ -591,7 +593,7 @@ window.SITE_CONTENT = {
           url: "https://2026.acmmm.org/"
         },
         {
-          label: "ACL ARR 2026 (regular reviewer)",
+          label: "ACL ARR 2026",
           url: "https://aclrollingreview.org/"
         },
         {
@@ -620,6 +622,9 @@ window.SITE_CONTENT = {
       title: "Journal Reviewer",
       items: [
         { label: "npj Digital Medicine", url: "https://www.nature.com/npjdigitalmed/" },
+        { label: "npj Mental Health Research" },
+        { label: "BMC Medical Imaging" },
+        { label: "Technology and Health Care" },
         { label: "npj Aging", url: "https://www.nature.com/npjamd/" },
         {
           label: "IEEE TCSVT",

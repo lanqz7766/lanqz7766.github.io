@@ -120,6 +120,11 @@ window.SITE_CONTENT = {
           text: "Three papers were accepted to WACV 2027."
         },
         {
+          date: "Oct",
+          text: "Recognized as an Outstanding Reviewer at CVPR 2026.",
+          highlights: ["Outstanding Reviewer"]
+        },
+        {
           date: "Sep",
           text: "Three papers were accepted to NeurIPS 2026: BrainTRACE and OpenBrain in the Evaluations & Datasets Track, and ValuSpec as a Poster."
         },

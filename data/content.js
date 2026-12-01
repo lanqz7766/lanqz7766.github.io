@@ -48,6 +48,7 @@ window.SITE_CONTENT = {
     "ICLR 2026": "https://iclr.cc/Conferences/2026",
     "ECCV 2026": "https://eccv.ecva.net/",
     "EMNLP 2026": "https://2026.emnlp.org/",
+    "AAAI 2027": "https://aaai.org/conference/aaai/aaai-27/",
     "WACV 2027": "https://wacv.thecvf.com/",
     "1st Latent Visual Reasoning (LVR) Workshop": "https://chenliu-1996.github.io/LVR-WACV2027/",
     "ICCV 2025": "https://iccv.thecvf.com/",
@@ -105,6 +106,10 @@ window.SITE_CONTENT = {
     {
       year: "2026",
       items: [
+        {
+          date: "Dec",
+          text: "Two papers were accepted to AAAI 2027: Trust Is Not Enough and Crash-Aphasia."
+        },
         {
           date: "Nov",
           text: "Awarded the 2027 CPRIT BIG-TCR Postdoctoral Research Fellowship at UTHealth Houston ($84,013/year + travel support).",
@@ -174,6 +179,23 @@ window.SITE_CONTENT = {
   ],
 
   selectedPublications: [
+    {
+      "id": "trust-is-not-enough",
+      "title": "Trust Is Not Enough: Influence Calibration for On-Policy Self-Distillation in Agentic RL",
+      "authors": "Qizhen Lan, Xi Xiao, Xiangchen Guan, Mengchen Fan, Moule Lin, Jung Im Choi, Lijing Zhu",
+      "venue": "AAAI 2027",
+      "image": "assets/img/ICSD-teaser.png",
+      "figures": [
+        { "src": "assets/img/ICSD-teaser.png", "label": "Teaser" },
+        { "src": "assets/img/ICSD-method.png", "label": "Method overview" }
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2608.14945"
+        }
+      ]
+    },
     {
       id: "braintrace",
       title: "BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning",
@@ -301,6 +323,17 @@ window.SITE_CONTENT = {
   ],
 
   otherPublications: [
+    {
+      "year": "2027",
+      "items": [
+        {
+          "id": "crash-aphasia",
+          "title": "Crash-Aphasia: A Runtime-Error Rank–Decision Gap in Code LLMs",
+          "authors": "Moule Lin, Qizhen Lan, David Gregg, Goetz Botterweck",
+          "venue": "AAAI 2027"
+        }
+      ]
+    },
     {
       year: "2026",
       items: [

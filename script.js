@@ -609,7 +609,20 @@
         body.append(links);
       }
 
-      article.append(createFigureButton(image, pub.title), body);
+      let figures = createFigureButton(image, pub.title);
+      if (pub.figures?.length) {
+        figures = document.createElement("div");
+        figures.className = "publication-gallery";
+        pub.figures.forEach((figure) => {
+          const preview = document.createElement("img");
+          preview.className = "pub-image";
+          preview.src = figure.src;
+          preview.alt = `${pub.title}: ${figure.label}`;
+          preview.loading = "lazy";
+          figures.append(createFigureButton(preview, `${pub.title}: ${figure.label}`));
+        });
+      }
+      article.append(figures, body);
       target.append(article);
     });
   }

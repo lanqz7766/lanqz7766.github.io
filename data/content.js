@@ -77,47 +77,47 @@ window.SITE_CONTENT = {
   researchInterests: [
     {
       title: "Agentic AI & LLM Post-Training",
-      text: "I study how agents choose tools and revise workflows after a failed step. In LLM post-training, I use reinforcement learning to decide how much weight to give each token of teacher feedback.",
+      text: "I study how agents learn from feedback and recover from failed actions.",
       papers: [
-        { label: "ICLR'27 Bayesian-Harness", url: "#bayesian-harness" },
-        { label: "ICLR'27 Decoupled OPD", url: "#decoupled-opd" },
-        { label: "AAAI'27 ICSD", url: "#trust-is-not-enough" },
-        { label: "EMNLP'26 ComfySearch", url: "#comfysearch" },
-        { label: "WWW'26 DAAO", url: "#daao" }
+        { label: "Bayesian-Harness", url: "#bayesian-harness" },
+        { label: "Decoupled OPD", url: "#decoupled-opd" },
+        { label: "ICSD", url: "#trust-is-not-enough" },
+        { label: "ComfySearch", url: "#comfysearch" },
+        { label: "DAAO", url: "#daao" }
       ]
     },
     {
       title: "Medical AI",
-      text: "I build benchmarks and datasets for brain MRI to test whether models can trace changes across scans. I also develop compact models that preserve fine anatomical detail in 3D segmentation.",
+      text: "I build benchmarks for tracking changes in brain MRI and compact models for 3D segmentation.",
       papers: [
-        { label: "NeurIPS'26 BrainTRACE", url: "#braintrace" },
-        { label: "NeurIPS'26 OpenBrain", url: "#openbrain" },
-        { label: "MICCAI'26 DCD", url: "#dcd" },
-        { label: "MICCAI'26 DPRD", url: "#dprd" },
-        { label: "MICCAI'26 Time Matters", url: "#time-matters" },
-        { label: "npj Health Systems'26 Clinical Workflows", url: "#clinical-workflows" }
+        { label: "BrainTRACE", url: "#braintrace" },
+        { label: "OpenBrain", url: "#openbrain" },
+        { label: "DCD", url: "#dcd" },
+        { label: "DPRD", url: "#dprd" },
+        { label: "Time Matters", url: "#time-matters" },
+        { label: "Clinical Workflows", url: "#clinical-workflows" }
       ]
     },
     {
       title: "Multimodal Learning",
-      text: "I study how models connect language to visual evidence. My work ranges from representing data in charts to finding the moments in a long video that support an answer about a person.",
+      text: "I study how models represent charts and find evidence in long videos.",
       papers: [
-        { label: "ICLR'27 OmniFigure", url: "#omnifigure" },
-        { label: "EMNLP'26 KnowMeBenchV2", url: "#knowmebench-v2" },
-        { label: "ECCV'26 VIGIL", url: "#vigil" },
-        { label: "ACL'26 KnowMe-Bench", url: "#knowme-bench" }
+        { label: "OmniFigure", url: "#omnifigure" },
+        { label: "KnowMeBenchV2", url: "#knowmebench-v2" },
+        { label: "VIGIL", url: "#vigil" },
+        { label: "KnowMe-Bench", url: "#knowme-bench" }
       ]
     },
     {
       title: "Efficient AI",
-      text: "I use prompt tuning to adapt vision models and distillation to compress object detectors for autonomous driving. I also study how speculative decoding can speed up LLM inference.",
+      text: "I compress vision models for object detection and use speculative decoding to speed up LLMs.",
       papers: [
-        { label: "ICLR'27 Beyond Endpoints", url: "#beyond-endpoints" },
-        { label: "NeurIPS'26 ValuSpec", url: "#valuspec" },
-        { label: "WACV'26 CLoCKDistill", url: "#clockdistill" },
-        { label: "ICCV'25 ACAM-KD", url: "#acam-kd" },
-        { label: "WACV'24 GKD", url: "#gkd" },
-        { label: "T-IV'22 Adaptive KD", url: "#adaptive-kd" }
+        { label: "Beyond Endpoints", url: "#beyond-endpoints" },
+        { label: "ValuSpec", url: "#valuspec" },
+        { label: "CLoCKDistill", url: "#clockdistill" },
+        { label: "ACAM-KD", url: "#acam-kd" },
+        { label: "GKD", url: "#gkd" },
+        { label: "Adaptive KD", url: "#adaptive-kd" }
       ]
     }
   ],
@@ -211,7 +211,8 @@ window.SITE_CONTENT = {
     {
       "id": "trust-is-not-enough",
       "title": "Trust Is Not Enough: Influence Calibration for On-Policy Self-Distillation in Agentic RL",
-      "authors": "Qizhen Lan, Xi Xiao, Xiangchen Guan, Mengchen Fan, Moule Lin, Jung Im Choi, Lijing Zhu",
+      "authors": "Qizhen Lan*, Xi Xiao*, Xiangchen Guan*, Mengchen Fan, Moule Lin, Jung Im Choi, Lijing Zhu†",
+      "contribution": "* Co-first authors · † Corresponding author",
       "venue": "AAAI 2027",
       "image": "assets/img/ICSD-teaser.png",
       "figures": [
@@ -222,6 +223,14 @@ window.SITE_CONTENT = {
         {
           "label": "Paper",
           "url": "https://arxiv.org/abs/2608.14945"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/lanqz7766/Influence-Calibration-for-On-Policy-Self-Distillation-in-Agentic-RL"
+        },
+        {
+          "label": "Project",
+          "url": "https://lanqz7766.github.io/Influence-Calibration-for-On-Policy-Self-Distillation-in-Agentic-RL/"
         }
       ]
     },

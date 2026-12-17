@@ -515,6 +515,11 @@
   function renderResearch() {
     const target = $("research-content");
     target.replaceChildren();
+    const publications = [
+      ...content.selectedPublications,
+      ...content.otherPublications.flatMap(group => group.items)
+    ];
+    const byId = new Map(publications.map(pub => [pub.id, pub]));
     content.researchInterests.forEach((item) => {
       const row = document.createElement("article");
       row.className = "research-item";
@@ -533,7 +538,7 @@
       const body = document.createElement("p");
       appendLinkedText(body, item.text);
       const copy = document.createElement("div");
-      copy.append(title, body);
+      copy.append(body);
 
       if (item.papers && item.papers.length) {
         const papers = document.createElement("div");
@@ -541,12 +546,14 @@
         papers.setAttribute("aria-label", `Representative work in ${item.title}`);
         item.papers.forEach((paper) => {
           const link = createLink(paper, "research-paper-link", { icon: false });
+          const pub = byId.get(paper.url.slice(1));
+          link.title = pub.title + " · " + pub.venue;
           papers.append(link);
         });
         copy.append(papers);
       }
 
-      row.append(copy);
+      row.append(title, copy);
       target.append(row);
     });
   }

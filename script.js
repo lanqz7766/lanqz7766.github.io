@@ -28,6 +28,7 @@
     conference: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 11h18M8 15h3M8 18h7"/>',
     expand: '<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>',
     medical: '<g stroke="none"><path d="M8 3h8v5h-2V5h-4v3H8Z" fill="#527e77"/><path d="M4 7h16v2h2v11h-2v2H4v-2H2V9h2Z" fill="#527e77"/><path d="M4 9h16v10h-2v1H4Z" fill="#8fbbb0"/><path d="M4 9h14v2H4Z" fill="#cde4d7"/><path d="M18 9h2v10h-2ZM4 18h14v2H4Z" fill="#719c98"/><path d="M10 11h4v3h3v3h-3v3h-4v-3H7v-3h3Z" fill="#5e8b80"/><path d="M10 10h4v3h3v3h-3v3h-4v-3H7v-3h3Z" fill="#f2f5de"/><path d="M4 9h2v2H4Z" fill="#f2f8ed"/></g>',
+    multimodal: '<g stroke="none"><path fill="#765f82" d="M2 3h17v2h2v12H2Z"/><path fill="#e9dfee" d="M4 5h15v10H4Z"/><path fill="#cf9b56" d="M6 7h3v3H6Z"/><path fill="#a18caf" d="M4 13h2v-2h3v2h2v-3h2V8h3v2h2v2h1v3H4Z"/><path fill="#564c73" d="M10 12h13v8h-6v2h-2v-2h-5Z"/><path fill="#f8f3ed" d="M12 14h9v1h-9Zm0 3h6v1h-6Z"/></g>',
     chip: '<g stroke="none"><path d="M7 1h2v4H7Zm5 0h2v4h-2Zm5 0h2v4h-2ZM7 19h2v4H7Zm5 0h2v4h-2Zm5 0h2v4h-2ZM1 7h4v2H1Zm0 5h4v2H1Zm0 5h4v2H1ZM19 7h4v2h-4Zm0 5h4v2h-4Zm0 5h4v2h-4Z" fill="#b99b6b"/><path d="M6 4h12v2h2v12h-2v2H6v-2H4V6h2Z" fill="#8c714b"/><path d="M6 6h12v12H6Z" fill="#d9c299"/><path d="M6 6h12v2H6Z" fill="#f5e8cd"/><path d="M16 8h2v10H6v-2h10Z" fill="#b99b6b"/><path d="M9 9h6v6H9Z" fill="#8c714b"/><path d="M10 9h5v2h-3v2h2v2h-4v-2h1v-2h-1Z" fill="#fff1ca"/></g>',
     activity: '<path d="M22 12h-4l-3 8L9 4l-3 8H2"/>',
     zap: '<path d="M13 2 3 14h8l-1 8 11-14h-8l1-6Z"/>',
@@ -521,7 +522,8 @@
       title.textContent = item.title;
       const researchIcon = createIcon({
         "Medical AI": "medical",
-        "Agentic AI": "agent",
+        "Agentic AI & LLM Post-Training": "agent",
+        "Multimodal Learning": "multimodal",
         "Efficient AI": "chip"
       }[item.title]);
       if (researchIcon) {

@@ -1,6 +1,6 @@
 window.SITE_CONTENT = {
   siteMeta: {
-    lastUpdated: "October 15, 2026"
+    lastUpdated: "December 17, 2026"
   },
 
   profile: {
@@ -28,6 +28,7 @@ window.SITE_CONTENT = {
   },
 
   linkMap: {
+    "ICSD": "#trust-is-not-enough",
     "McWilliams School of Biomedical Informatics": "https://sbmi.uth.edu/",
     "University of Texas Health Science Center at Houston": "https://www.uth.edu/",
     "UTHealth Houston": "https://www.uth.edu/",
@@ -45,6 +46,11 @@ window.SITE_CONTENT = {
     "MICCAI 2026": "https://conferences.miccai.org/2026/en/",
     "WWW 2026": "https://www2026.thewebconf.org/",
     "ACL 2026 Main Conference": "https://2026.aclweb.org/program/accepted_main_conference/",
+    "ICLR 2027": "https://iclr.cc/Conferences/2027",
+    "Bayesian-Harness": "#bayesian-harness",
+    "Decoupled On-Policy Distillation": "#decoupled-opd",
+    "OmniFigure": "#omnifigure",
+    "Beyond Endpoints": "#beyond-endpoints",
     "ICLR 2026": "https://iclr.cc/Conferences/2026",
     "ECCV 2026": "https://eccv.ecva.net/",
     "EMNLP 2026": "https://2026.emnlp.org/",
@@ -60,8 +66,9 @@ window.SITE_CONTENT = {
   },
 
   about: [
-    "I am currently a Postdoctoral Research Fellow in the McWilliams School of Biomedical Informatics at UTHealth Houston, working with Dr. Xiaoqian Jiang. I received my Ph.D. in Computer Science from the University of Alabama at Birmingham, where I worked with Dr. Qing Tian.",
-    "My research spans computer vision, efficient deep learning, and agentic AI, with a primary focus on medical AI."
+    "My research focuses on agentic AI and LLM post-training. I study how multimodal agents decide when to act and when to gather more evidence. I developed ICSD, which uses the agent’s reinforcement learning objective to weight teacher feedback token by token.",
+    "I also build efficient vision models for medical imaging and design benchmarks to test whether models can track changes across brain MRI scans.",
+    "I am currently a Postdoctoral Research Fellow in the McWilliams School of Biomedical Informatics at UTHealth Houston, working with Dr. Xiaoqian Jiang. I received my Ph.D. in Computer Science from the University of Alabama at Birmingham, where I worked with Dr. Qing Tian."
   ],
 
   collaboration:
@@ -69,35 +76,48 @@ window.SITE_CONTENT = {
 
   researchInterests: [
     {
-      title: "Medical AI",
-      text: "I build benchmarks and open data resources for evidence-grounded reasoning in medical imaging, particularly brain MRI. I also develop knowledge distillation methods for efficient 3D segmentation, with an emphasis on accuracy under limited compute.",
+      title: "Agentic AI & LLM Post-Training",
+      text: "I study how agents choose tools and revise workflows after a failed step. In LLM post-training, I use reinforcement learning to decide how much weight to give each token of teacher feedback.",
       papers: [
-        { label: "NeurIPS'26 BrainTRACE", url: "#braintrace" },
-        { label: "NeurIPS'26 OpenBrain", url: "#openbrain" },
-        { label: "MICCAI'26 DCD", url: "https://arxiv.org/pdf/2605.26382" },
-        { label: "MICCAI'26 DPRD", url: "https://github.com/ClinicaAlpha/DPRD-3D-MedSeg" },
-        { label: "MICCAI'26 Time Matters", url: "https://github.com/siyuan-mei/JiR" },
-        { label: "npj Health Systems'26 Clinical Workflows", url: "https://arxiv.org/pdf/2601.09191" }
+        { label: "ICLR'27 Bayesian-Harness", url: "#bayesian-harness" },
+        { label: "ICLR'27 Decoupled OPD", url: "#decoupled-opd" },
+        { label: "AAAI'27 ICSD", url: "#trust-is-not-enough" },
+        { label: "EMNLP'26 ComfySearch", url: "#comfysearch" },
+        { label: "WWW'26 DAAO", url: "#daao" }
       ]
     },
     {
-      title: "Agentic AI",
-      text: "I develop agents that use tools and feedback to carry out multi-step tasks. My research covers medical-imaging prototypes, workflow generation, and adaptive multi-agent coordination. Related work addresses efficient LLM inference through speculative decoding.",
+      title: "Medical AI",
+      text: "I build benchmarks and datasets for brain MRI to test whether models can trace changes across scans. I also develop compact models that preserve fine anatomical detail in 3D segmentation.",
       papers: [
-        { label: "EMNLP'26 ComfySearch", url: "https://arxiv.org/pdf/2601.04060" },
-        { label: "WWW'26 DAAO", url: "https://github.com/AutoAgents-ai/DAAO" },
-        { label: "NeurIPS'26 ValuSpec", url: "#valuspec" },
-        { label: "ACL'26 KnowMe-Bench", url: "https://arxiv.org/pdf/2601.04745" }
+        { label: "NeurIPS'26 BrainTRACE", url: "#braintrace" },
+        { label: "NeurIPS'26 OpenBrain", url: "#openbrain" },
+        { label: "MICCAI'26 DCD", url: "#dcd" },
+        { label: "MICCAI'26 DPRD", url: "#dprd" },
+        { label: "MICCAI'26 Time Matters", url: "#time-matters" },
+        { label: "npj Health Systems'26 Clinical Workflows", url: "#clinical-workflows" }
+      ]
+    },
+    {
+      title: "Multimodal Learning",
+      text: "I study how models connect language to visual evidence. My work ranges from representing data in charts to finding the moments in a long video that support an answer about a person.",
+      papers: [
+        { label: "ICLR'27 OmniFigure", url: "#omnifigure" },
+        { label: "EMNLP'26 KnowMeBenchV2", url: "#knowmebench-v2" },
+        { label: "ECCV'26 VIGIL", url: "#vigil" },
+        { label: "ACL'26 KnowMe-Bench", url: "#knowme-bench" }
       ]
     },
     {
       title: "Efficient AI",
-      text: "I develop knowledge distillation and model compression methods for accurate visual perception with less computation. Building on my doctoral research, I focus on compact models for object detection and segmentation, including applications in autonomous driving.",
+      text: "I use prompt tuning to adapt vision models and distillation to compress object detectors for autonomous driving. I also study how speculative decoding can speed up LLM inference.",
       papers: [
-        { label: "ICCV'25 ACAM-KD", url: "https://arxiv.org/pdf/2503.06307" },
-        { label: "WACV'24 GKD", url: "https://openaccess.thecvf.com/content/WACV2024/papers/Lan_Gradient-Guided_Knowledge_Distillation_for_Object_Detectors_WACV_2024_paper.pdf" },
-        { label: "WACV'26 CLoCKDistill", url: "https://arxiv.org/pdf/2502.10683" },
-        { label: "T-IV Adaptive KD", url: "https://par.nsf.gov/servlets/purl/10405166" }
+        { label: "ICLR'27 Beyond Endpoints", url: "#beyond-endpoints" },
+        { label: "NeurIPS'26 ValuSpec", url: "#valuspec" },
+        { label: "WACV'26 CLoCKDistill", url: "#clockdistill" },
+        { label: "ICCV'25 ACAM-KD", url: "#acam-kd" },
+        { label: "WACV'24 GKD", url: "#gkd" },
+        { label: "T-IV'22 Adaptive KD", url: "#adaptive-kd" }
       ]
     }
   ],
@@ -106,6 +126,10 @@ window.SITE_CONTENT = {
     {
       year: "2026",
       items: [
+        {
+          date: "Dec",
+          text: "Four papers were accepted to ICLR 2027: Bayesian-Harness, Decoupled On-Policy Distillation, OmniFigure, and Beyond Endpoints."
+        },
         {
           date: "Dec",
           text: "Two papers were accepted to AAAI 2027: Trust Is Not Enough and Crash-Aphasia."
@@ -241,6 +265,7 @@ window.SITE_CONTENT = {
       ]
     },
     {
+      id: "dprd",
       title: "Displacement Preserving Relational Distillation for Robust Medical Segmentation",
       authors: "Zhicheng Ding*, Xinyu Chu*, Jung Im Choi, Qing Tian†, Tianyu Shi, Xiaoqian Jiang, Lijing Zhu, Qizhen Lan†",
       venue: "MICCAI 2026",
@@ -265,6 +290,7 @@ window.SITE_CONTENT = {
       ]
     },
     {
+      id: "knowme-bench",
       title: "KnowMe-Bench: Benchmarking Person Understanding for Lifelong Digital Companions",
       authors: "Tingyu Wu, Zhisheng Chen, Ziyan Weng, Shuhe Wang, Shuo Zhang, Sen Hu, Silin Wu, Qizhen Lan†, Huacan Wang, Ronghao Chen",
       venue: "ACL 2026 Main Conference",
@@ -277,6 +303,7 @@ window.SITE_CONTENT = {
       ]
     },
     {
+      id: "vigil",
       title: "Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs",
       authors: "Xi Xiao*, Chen Liu*, Chih-Ting Liao, Yunbei Zhang, Qizhen Lan, Yuxiang Wei, Lin Zhao, Janet Wang, Jianyang Gu, Muchao Ye, Tianyang Wang, Hao Xu",
       venue: "ECCV 2026",
@@ -289,6 +316,7 @@ window.SITE_CONTENT = {
       ]
     },
     {
+      id: "acam-kd",
       title: "ACAM-KD: Adaptive and Cooperative Attention Masking for Knowledge Distillation",
       authors: "Qizhen Lan, Qing Tian",
       venue: "ICCV 2025",
@@ -312,6 +340,7 @@ window.SITE_CONTENT = {
       ]
     },
     {
+      id: "gkd",
       title: "Gradient-Guided Knowledge Distillation for Object Detectors",
       authors: "Qizhen Lan, Qing Tian",
       venue: "WACV 2024",
@@ -331,6 +360,30 @@ window.SITE_CONTENT = {
     {
       "year": "2027",
       "items": [
+        {
+          "id": "bayesian-harness",
+          "title": "Bayesian-Harness: Probabilistic Knowledge Control for LLM Agents",
+          "authors": "Moule Lin, Qizhen Lan, David Gregg, Goetz Botterweck",
+          "venue": "ICLR 2027"
+        },
+        {
+          "id": "decoupled-opd",
+          "title": "Decoupled On-Policy Distillation for LLM Reasoning",
+          "authors": "Moule Lin, Qizhen Lan, David Gregg, Goetz Botterweck",
+          "venue": "ICLR 2027"
+        },
+        {
+          "id": "omnifigure",
+          "title": "OmniFigure: Unifying Representation for Data Visualization",
+          "authors": "Zhihao Xu, Qizhen Lan, Yifan Zhou, Jingkuan Yang, Qiuran Ren, Rongfeng Zheng, Mingyang Yan, Huacan Wang, Jingping Liu, Yongxin Ni, Youhua Li, Ronghao Chen, Zaoqu Liu",
+          "venue": "ICLR 2027"
+        },
+        {
+          "id": "beyond-endpoints",
+          "title": "Beyond Endpoints: Bézier Paths for Visual Prompt Tuning",
+          "authors": "Chenzhi Zheng, Xi Xiao, Chih-Ting Liao, Qizhen Lan, Jingwen Lin, Tianyang Wang, Hao Xu, Xin Cao",
+          "venue": "ICLR 2027"
+        },
         {
           "id": "crash-aphasia",
           "title": "Crash-Aphasia: A Runtime-Error Rank–Decision Gap in Code LLMs",
@@ -377,12 +430,14 @@ window.SITE_CONTENT = {
       year: "2027",
       items: [
         {
+          id: "comfysearch",
           title: "ComfySearch: Autonomous Exploration and Reasoning for ComfyUI Workflows",
           authors: "Jinwei Su*, Qizhen Lan*, Zeyu Wang, Yinghui Xia, Hairu Wen, Yiqun Duan, Xi Xiao, Yang Jingsong, Lewei He, Tianyu Shi",
           venue: "EMNLP 2026 Findings (Accepted)",
           links: [{ label: "Paper", url: "https://arxiv.org/pdf/2601.04060" }]
         },
         {
+          id: "knowmebench-v2",
           title: "KnowMeBenchV2: Evidence-Grounded Person-Centric Long-Video Understanding",
           authors: "Tingyu Wu, Guangyu Cao, Qizhen Lan, Zhisheng Chen, Ziyan Weng, Bingkun Zhu, Miao Su, Chenglong Li, Zhengwei Xie, Huacan Wang, Sen Hu, Haocun Ye, Nan An, Zaoqu Liu, Ronghao Chen",
           venue: "EMNLP 2026 Main Conference (Oral)"
@@ -405,25 +460,24 @@ window.SITE_CONTENT = {
           venue: "Neural Networks, 2026"
         },
         {
+          id: "clinical-workflows",
           title: "From Performance to Practice: Knowledge-Distilled Segmentator for On-Premises Clinical Workflows",
           authors: "Qizhen Lan, Aaron Choi, Jun Ma, Bo Wang, Zhongming Zhao, Xiaoqian Jiang, Yu-Chun Hsu",
           venue: "npj Health Systems, 2026",
           links: [{ label: "Paper", url: "https://arxiv.org/pdf/2601.09191" }]
         },
         {
+          id: "daao",
           title: "Difficulty-Aware Agentic Orchestration for Query-Specific Multi-Agent Workflows",
           authors: "Jinwei Su*, Qizhen Lan*, Yinghui Xia, Lifan Sun, Weiyou Tian, Tianyu Shi, Xinyuan Song, Lewei He",
-          venue: "WWW 2026 Research Track, 20.1% acceptance rate"
-        }
-      ]
-    },
-    {
-      year: "2025",
-      items: [
+          venue: "WWW 2026 Research Track, 20.1% acceptance rate",
+          links: [{ label: "Code", url: "https://github.com/AutoAgents-ai/DAAO" }]
+        },
         {
+          id: "clockdistill",
           title: "CLoCKDistill: Consistent Location-and-Context-aware Knowledge Distillation for DETRs",
           authors: "Qizhen Lan, Qing Tian",
-          venue: "WACV 2025",
+          venue: "WACV 2026",
           links: [{ label: "Paper", url: "https://arxiv.org/pdf/2502.10683" }]
         }
       ]
@@ -432,6 +486,7 @@ window.SITE_CONTENT = {
       year: "2022",
       items: [
         {
+          id: "adaptive-kd",
           title: "Instance, Scale, and Teacher Adaptive Knowledge Distillation for Visual Detection in Autonomous Driving",
           authors: "Qizhen Lan, Qing Tian",
           venue: "IEEE Transactions on Intelligent Vehicles",

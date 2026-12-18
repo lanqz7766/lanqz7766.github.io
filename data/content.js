@@ -235,6 +235,23 @@ window.SITE_CONTENT = {
       ]
     },
     {
+      id: "decoupled-opd",
+      title: "Decoupled On-Policy Distillation for LLM Reasoning",
+      authors: "Moule Lin, Qizhen Lan, David Gregg, Goetz Botterweck",
+      venue: "ICLR 2027",
+      image: "assets/img/Decoupled-OPD-fig1.webp",
+      links: [{ label: "Paper", url: "https://openreview.net/forum?id=eoGzZttUQr" }]
+    },
+    {
+      id: "medstp",
+      title: "MedSTP: Preserving Subspace and Transition Evidence for Medical VQA Token Pruning",
+      authors: "Mengchen Fan*, Qizhen Lan*, Xi Xiao, Lin Zhao, Liang He, Tianyang Wang, Xiaoqian Jiang, Pulin Che†, Baocheng Geng†",
+      venue: "WACV 2027",
+      contribution: "* Co-first authors · † Corresponding authors",
+      image: "assets/img/MedSTP-method.webp",
+      links: [{ label: "Paper", url: "https://arxiv.org/abs/2610.22751" }]
+    },
+    {
       id: "braintrace",
       title: "BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning",
       authors: "Qizhen Lan*, Mengchen Fan*, Hang Zhang*, Jingwei Duan, Moule Lin, Jialin Chen, Baocheng Geng, Xiaoqian Jiang†",
@@ -286,16 +303,24 @@ window.SITE_CONTENT = {
       ]
     },
     {
-      id: "time-matters",
-      title: "Time Matters: Rethinking Diffusion and Flow Models in One-Step Medical Image Translation",
-      authors: "Siyuan Mei, Yanteng Zhang, Yan Xia, Qizhen Lan, Yipeng Sun, Siming Bayer, Zirong Li, Chengze Ye, Daiqi Liu, Xiaoqian Jiang, Fuxin Fan, Yixing Huang, Andreas Maier",
-      venue: "MICCAI 2026",
-      contribution: "Co-author",
-      note: "Nominated & Shortlisted: Best Paper and Young Scientist Award · Early Accept · Oral Presentation",
-      image: "assets/img/Time-Matters-main.png",
+      id: "comfysearch",
+      title: "ComfySearch: Autonomous Exploration and Reasoning for ComfyUI Workflows",
+      authors: "Jinwei Su*, Qizhen Lan*, Zeyu Wang, Yinghui Xia, Hairu Wen, Yiqun Duan, Xi Xiao, Yang Jingsong, Lewei He, Tianyu Shi",
+      venue: "EMNLP 2026 Findings (Accepted)",
+      contribution: "* Co-first authors",
+      image: "assets/img/ComfySearch-method.webp",
+      links: [{ label: "Paper", url: "https://arxiv.org/pdf/2601.04060" }]
+    },
+    {
+      id: "daao",
+      title: "Difficulty-Aware Agentic Orchestration for Query-Specific Multi-Agent Workflows",
+      authors: "Jinwei Su*, Qizhen Lan*, Yinghui Xia, Lifan Sun, Weiyou Tian, Tianyu Shi, Xinyuan Song, Lewei He",
+      venue: "WWW 2026 Research Track, 20.1% acceptance rate",
+      contribution: "* Co-first authors",
+      image: "assets/img/DAAO-main.webp",
       links: [
-        { label: "Paper", url: "https://papers.miccai.org/miccai-2026/paper/0293_paper.pdf" },
-        { label: "Code", url: "https://github.com/siyuan-mei/JiR" }
+        { label: "Paper", url: "https://arxiv.org/abs/2509.11079" },
+        { label: "Code", url: "https://github.com/AutoAgents-ai/DAAO" }
       ]
     },
     {
@@ -312,55 +337,16 @@ window.SITE_CONTENT = {
       ]
     },
     {
-      id: "vigil",
-      title: "Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs",
-      authors: "Xi Xiao*, Chen Liu*, Chih-Ting Liao, Yunbei Zhang, Qizhen Lan, Yuxiang Wei, Lin Zhao, Janet Wang, Jianyang Gu, Muchao Ye, Tianyang Wang, Hao Xu",
-      venue: "ECCV 2026",
+      id: "time-matters",
+      title: "Time Matters: Rethinking Diffusion and Flow Models in One-Step Medical Image Translation",
+      authors: "Siyuan Mei, Yanteng Zhang, Yan Xia, Qizhen Lan, Yipeng Sun, Siming Bayer, Zirong Li, Chengze Ye, Daiqi Liu, Xiaoqian Jiang, Fuxin Fan, Yixing Huang, Andreas Maier",
+      venue: "MICCAI 2026",
       contribution: "Co-author",
-      image: "assets/img/VIGIL-main.webp?v=20260619",
+      note: "Nominated & Shortlisted: Best Paper and Young Scientist Award · Early Accept · Oral Presentation",
+      image: "assets/img/Time-Matters-main.png",
       links: [
-        { label: "Paper", url: "https://arxiv.org/pdf/2606.26387" },
-        { label: "Project", url: "https://xixiaouab.github.io/VIGIL/" },
-        { label: "GitHub", url: "https://github.com/xixiaouab/VIGIL" }
-      ]
-    },
-    {
-      id: "acam-kd",
-      title: "ACAM-KD: Adaptive and Cooperative Attention Masking for Knowledge Distillation",
-      authors: "Qizhen Lan, Qing Tian",
-      venue: "ICCV 2025",
-      contribution: "First author",
-      image: "assets/img/ACAM-KD.png",
-      links: [{ label: "Paper", url: "https://arxiv.org/pdf/2503.06307" }]
-    },
-    {
-      id: "ddmr",
-      title: "Improving Deep Detector Robustness via Detection-Related Discriminant Maximization and Reorganization",
-      authors: "Jung Im Choi*, Qizhen Lan*, Qing Tian",
-      venue: "WACV 2025",
-      contribution: "Co-first author",
-      note: "Oral Presentation",
-      image: "assets/img/DDMR.png",
-      links: [
-        {
-          label: "Paper",
-          url: "https://openaccess.thecvf.com/content/WACV2025/papers/Choi_Improving_Deep_Detector_Robustness_via_Detection-Related_Discriminant_Maximization_and_Reorganization_WACV_2025_paper.pdf"
-        }
-      ]
-    },
-    {
-      id: "gkd",
-      title: "Gradient-Guided Knowledge Distillation for Object Detectors",
-      authors: "Qizhen Lan, Qing Tian",
-      venue: "WACV 2024",
-      contribution: "First author",
-      image: "assets/img/GKD.png?v=20260618-crop",
-      links: [
-        {
-          label: "Paper",
-          url: "https://openaccess.thecvf.com/content/WACV2024/papers/Lan_Gradient-Guided_Knowledge_Distillation_for_Object_Detectors_WACV_2024_paper.pdf"
-        },
-        { label: "Code", url: "https://github.com/lanqz7766/GKD" }
+        { label: "Paper", url: "https://papers.miccai.org/miccai-2026/paper/0293_paper.pdf" },
+        { label: "Code", url: "https://github.com/siyuan-mei/JiR" }
       ]
     }
   ],
@@ -372,12 +358,6 @@ window.SITE_CONTENT = {
         {
           "id": "bayesian-harness",
           "title": "Bayesian-Harness: Probabilistic Knowledge Control for LLM Agents",
-          "authors": "Moule Lin, Qizhen Lan, David Gregg, Goetz Botterweck",
-          "venue": "ICLR 2027"
-        },
-        {
-          "id": "decoupled-opd",
-          "title": "Decoupled On-Policy Distillation for LLM Reasoning",
           "authors": "Moule Lin, Qizhen Lan, David Gregg, Goetz Botterweck",
           "venue": "ICLR 2027"
         },
@@ -427,6 +407,19 @@ window.SITE_CONTENT = {
           venue: "NeurIPS 2026 XAI4Science Workshop (Non-archival)"
         },
         {
+          id: "vigil",
+          title: "Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs",
+          authors: "Xi Xiao*, Chen Liu*, Chih-Ting Liao, Yunbei Zhang, Qizhen Lan, Yuxiang Wei, Lin Zhao, Janet Wang, Jianyang Gu, Muchao Ye, Tianyang Wang, Hao Xu",
+          venue: "ECCV 2026",
+          contribution: "Co-author",
+          image: "assets/img/VIGIL-main.webp?v=20260619",
+          links: [
+            { label: "Paper", url: "https://arxiv.org/pdf/2606.26387" },
+            { label: "Project", url: "https://xixiaouab.github.io/VIGIL/" },
+            { label: "GitHub", url: "https://github.com/xixiaouab/VIGIL" }
+          ]
+        },
+        {
           id: "valuspec",
           title: "ValuSpec: Plug-and-Play Candidate Valuation before Target Verification for Tree-Based Speculative Decoding",
           authors: "Liang He, SiYuan Ma, Qishi Zhan, Yongqi Fan, Mingyu Cao, Qizhen Lan, Zhaolu Kang, Xilu Wang",
@@ -438,13 +431,6 @@ window.SITE_CONTENT = {
     {
       year: "2027",
       items: [
-        {
-          id: "comfysearch",
-          title: "ComfySearch: Autonomous Exploration and Reasoning for ComfyUI Workflows",
-          authors: "Jinwei Su*, Qizhen Lan*, Zeyu Wang, Yinghui Xia, Hairu Wen, Yiqun Duan, Xi Xiao, Yang Jingsong, Lewei He, Tianyu Shi",
-          venue: "EMNLP 2026 Findings (Accepted)",
-          links: [{ label: "Paper", url: "https://arxiv.org/pdf/2601.04060" }]
-        },
         {
           id: "knowmebench-v2",
           title: "KnowMeBenchV2: Evidence-Grounded Person-Centric Long-Video Understanding",
@@ -476,18 +462,60 @@ window.SITE_CONTENT = {
           links: [{ label: "Paper", url: "https://arxiv.org/pdf/2601.09191" }]
         },
         {
-          id: "daao",
-          title: "Difficulty-Aware Agentic Orchestration for Query-Specific Multi-Agent Workflows",
-          authors: "Jinwei Su*, Qizhen Lan*, Yinghui Xia, Lifan Sun, Weiyou Tian, Tianyu Shi, Xinyuan Song, Lewei He",
-          venue: "WWW 2026 Research Track, 20.1% acceptance rate",
-          links: [{ label: "Code", url: "https://github.com/AutoAgents-ai/DAAO" }]
-        },
-        {
           id: "clockdistill",
           title: "CLoCKDistill: Consistent Location-and-Context-aware Knowledge Distillation for DETRs",
           authors: "Qizhen Lan, Qing Tian",
           venue: "WACV 2026",
           links: [{ label: "Paper", url: "https://arxiv.org/pdf/2502.10683" }]
+        }
+      ]
+    },
+    {
+      year: "2025",
+      items: [
+        {
+          id: "acam-kd",
+          title: "ACAM-KD: Adaptive and Cooperative Attention Masking for Knowledge Distillation",
+          authors: "Qizhen Lan, Qing Tian",
+          venue: "ICCV 2025",
+          contribution: "First author",
+          image: "assets/img/ACAM-KD.png",
+          links: [{ label: "Paper", url: "https://arxiv.org/pdf/2503.06307" }]
+        },
+        {
+          id: "ddmr",
+          title: "Improving Deep Detector Robustness via Detection-Related Discriminant Maximization and Reorganization",
+          authors: "Jung Im Choi*, Qizhen Lan*, Qing Tian",
+          venue: "WACV 2025",
+          contribution: "Co-first author",
+          note: "Oral Presentation",
+          image: "assets/img/DDMR.png",
+          links: [
+            {
+              label: "Paper",
+              url: "https://openaccess.thecvf.com/content/WACV2025/papers/Choi_Improving_Deep_Detector_Robustness_via_Detection-Related_Discriminant_Maximization_and_Reorganization_WACV_2025_paper.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      year: "2024",
+      items: [
+        {
+          id: "gkd",
+          title: "Gradient-Guided Knowledge Distillation for Object Detectors",
+          authors: "Qizhen Lan, Qing Tian",
+          venue: "WACV 2024",
+          contribution: "First author",
+          image: "assets/img/GKD.png?v=20260618-crop",
+          links: [
+            {
+              label: "Paper",
+              url: "https://openaccess.thecvf.com/content/WACV2024/papers/Lan_Gradient-Guided_Knowledge_Distillation_for_Object_Detectors_WACV_2024_paper.pdf"
+            },
+            { label: "Code", url: "https://github.com/lanqz7766/GKD" }
+          ]
         }
       ]
     },

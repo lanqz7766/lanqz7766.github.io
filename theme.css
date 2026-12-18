@@ -14,21 +14,8 @@
 .site-header { background: rgba(253,252,249,.95); }
 .nav-list a { color: #434c58; }
 .reading-progress { background: #8faecb; }
-.home-section { margin-top: 34px; margin-bottom: 30px; padding-top: 32px; padding-bottom: 32px; gap: 28px; }
 .home-section .avatar { box-shadow: 4px 4px 0 #f0e5d2; }
-.profile-identity { margin-bottom: 24px; }
 .collaboration-line { background: #fcf9f2; border-color: #e8e2d5; border-left-color: #c6b58f; color: #555b62; }
-.home-station::before {
-  inset: -8px 0 22px;
-  background:
-    radial-gradient(ellipse at 62% 39%, rgba(156,196,229,.23), rgba(232,242,249,.15) 46%, transparent 72%),
-    radial-gradient(ellipse at 37% 64%, rgba(251,236,215,.40), transparent 66%);
-}
-/* Feather the ground-shadow edge into the page without changing the model. */
-.home-station .stage canvas, .home-station .stage img {
-  -webkit-mask-image: linear-gradient(#000 94%, transparent);
-  mask-image: linear-gradient(#000 94%, transparent);
-}
 .section { padding-top: 16px; padding-bottom: 38px; }
 .recognition-card:hover, .recognition-card:focus-within {
   border-color: #b5cce0; box-shadow: 0 9px 24px rgba(42,66,94,.065);
@@ -52,12 +39,8 @@
 .back-to-top { border-color: #cdddeb; background: #f5f8fc; color: #184581; box-shadow: 0 3px 10px rgba(42,66,94,.05); }
 .back-to-top:hover { background: #e7f0f8; }
 .figure-dialog-close { color: #184581; background: #eff5fa; }
-@media (max-width: 900px) {
-  .home-section { gap: 20px; }
-}
 @media (max-width: 760px) {
-  .home-section { margin-top: 22px; margin-bottom: 26px; padding: 18px 16px; }
-  .profile-identity { margin-bottom: 20px; }
+  .home-section { margin: 24px 0 30px; }
   .section { padding-top: 12px; padding-bottom: 30px; }
   .nav-shell::before { background: linear-gradient(to right, var(--bg), rgba(253,252,249,0)); }
   .nav-shell::after { background: linear-gradient(to left, var(--bg), rgba(253,252,249,0)); }

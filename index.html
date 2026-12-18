@@ -10,11 +10,12 @@
     />
     <link rel="icon" href="assets/img/favicon.svg?v=20261201-globe" type="image/svg+xml" />
     <link rel="alternate icon" href="assets/img/favicon.png?v=20261201-globe" type="image/png" sizes="96x96" />
-    <link rel="stylesheet" href="styles.css?v=20261217-compact" />
-    <link rel="stylesheet" href="station.css?v=20261125-clean-scene" />
+    <link rel="stylesheet" href="styles.css?v=20261217-cloud" />
     <link rel="stylesheet" href="academic-service.css?v=20261201-service-lists" />
-    <link rel="stylesheet" href="theme.css?v=20261217-compact" />
+    <link rel="stylesheet" href="theme.css?v=20261217-cloud" />
     <link rel="stylesheet" href="fellowship-year.css?v=20261125" />
+    <link rel="stylesheet" href="assets/research/cloud.css" />
+    <link rel="preload" href="assets/research/cortex.bin" as="fetch" crossorigin />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -38,17 +39,15 @@
 
     <main id="main" class="content">
       <section id="Home" class="home-section">
+        <img id="profile-avatar" class="avatar" src="assets/img/profile-placeholder.svg" alt="Qizhen Lan" />
         <div class="home-copy">
-          <div class="profile-identity">
-            <img id="profile-avatar" class="avatar" src="assets/img/profile-placeholder.svg" alt="Qizhen Lan" />
-            <div class="profile-heading">
-              <h1 id="profile-name">Qizhen Lan</h1>
-              <p class="profile-line">
-                <span id="profile-title"></span>
-                <span class="line-separator"> · </span>
-                <span id="profile-affiliation"></span>
-              </p>
-            </div>
+          <div class="profile-heading">
+            <h1 id="profile-name">Qizhen Lan</h1>
+            <p class="profile-line">
+              <span id="profile-title"></span>
+              <span class="line-separator"> · </span>
+              <span id="profile-affiliation"></span>
+            </p>
           </div>
           <div id="about-content" class="prose"></div>
           <p id="collaboration-note" class="collaboration-line"></p>
@@ -60,17 +59,17 @@
             <span id="wechat-contact" class="wechat-contact" hidden></span>
           </div>
         </div>
-        <figure id="clinagent-station" data-model="assets/scenes/clinagent-station.glb?v=20261124-soft-corners" class="home-station" aria-label="ClinAgent bear working at a computer">
-          <div class="stage" data-mode="static">
-            <img class="poster" src="assets/scenes/clinagent-poster.webp?v=20261124-soft-corners" width="680" height="570" decoding="async" alt="A warm brown voxel bear in a white coat, seated at a wooden desk facing a teal computer." />
-            <canvas hidden tabindex="0" role="img" aria-label="ClinAgent bear at work. Drag to rotate, or use the left and right arrow keys."></canvas>
-          </div>
-        </figure>
       </section>
 
         <section id="research" class="section research-section">
-          <h2>Research</h2>
-          <div id="research-content" class="research-list"></div>
+          <h2>Research Areas</h2>
+          <div class="atlas">
+            <div id="research-content" class="research-list"></div>
+            <figure class="space" aria-label="Research illustrations">
+              <canvas id="cloud" tabindex="0" role="img" aria-label="Interactive research illustration"></canvas>
+              <div class="switches" role="group" aria-label="Choose a research area"></div>
+            </figure>
+          </div>
         </section>
 
         <section id="news" class="section">
@@ -172,8 +171,10 @@
     </dialog>
 
     <script src="data/content.js?v=20261217-compact"></script>
-    <script src="script.js?v=20261217-compact"></script>
+    <script src="script.js?v=20261217-cloud"></script>
     <script src="fellowship-year.js?v=20261125"></script>
-    <script src="station.js?v=20261125-clean-scene" defer></script>
+    <script src="assets/research/details.js" defer></script>
+    <script src="assets/research/scenes.js" defer></script>
+    <script src="assets/research/cloud.js" defer></script>
   </body>
 </html>

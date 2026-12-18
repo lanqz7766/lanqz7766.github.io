@@ -57,18 +57,19 @@ Then visit:
 http://127.0.0.1:8027
 ```
 
-## ClinAgent Workstation
+## Research Areas
 
-The introduction's layout and soft scene background are in `station.css`.
-`station.js` loads the original model from `assets/scenes/clinagent-station.glb`
-with version-pinned Three.js modules. The transparent `clinagent-poster.webp`
-appears immediately and remains available if 3D loading is unavailable.
+The interactive illustrations in `assets/research/` use local Canvas and JS.
+Hover, tap or focus an area to change scenes. Drag the point cloud or use
+the arrow keys to rotate it. Animation pauses off screen and when the page
+is hidden. Reduced motion displays still frames with manual controls.
+The research list and paper links also work without the binary asset.
 
-Drag horizontally to rotate, or focus the scene and use the left/right arrow keys.
-Vertical touch swipes still scroll the page. Typing pauses offscreen, while the
-page is hidden, and when reduced motion is requested. Profile content and the
-existing navigation, publication archive and image previews remain in
-`data/content.js` and `script.js`.
+The four entries follow the order of `researchInterests` in `data/content.js`.
+The arm, songbird and car are procedural illustrations. The cortical model
+uses 20,484 vertices of the standard fsaverage5 template. Each vertex in
+`cortex.bin` uses seven signed bytes (XYZ, normal XYZ, sulcal depth).
+See [third-party notices](THIRD_PARTY_NOTICES.md) for the source.
 
 ## Palette and Awards
 

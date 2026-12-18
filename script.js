@@ -611,7 +611,11 @@
       venue.className = "pub-venue";
       appendLinkedText(venue, pub.venue);
 
-      body.append(title, authors, venue);
+      const meta = document.createElement("div");
+      meta.className = "pub-meta";
+      meta.append(venue);
+      body.className = "pub-copy";
+      body.append(meta, title, authors);
 
       if (pub.note) {
         const note = document.createElement("p");
@@ -629,15 +633,12 @@
           item.textContent = label;
           note.append(item);
         });
-        body.append(note);
+        meta.append(note);
       }
 
-      if (pub.links && pub.links.length) {
-        const links = document.createElement("div");
-        links.className = "pub-links";
-        pub.links.forEach((link) => links.append(createLink(link)));
-        body.append(links);
-      }
+      const links = document.createElement("div");
+      links.className = "pub-links";
+      pub.links?.forEach((link) => links.append(createLink(link)));
 
       let figures = createFigureButton(image, pub.title);
       if (pub.figures?.length) {
@@ -652,7 +653,7 @@
           figures.append(createFigureButton(preview, `${pub.title}: ${figure.label}`));
         });
       }
-      article.append(figures, body);
+      article.append(body, figures, links);
       target.append(article);
     });
   }
